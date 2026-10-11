@@ -9,7 +9,7 @@ triggers:
   - "structured bug id"
   - "trace capture"
 risk: unverified
-author: william-fitzpatrick
+author: paul-kirby
 tags: [kirby, ai-agent, workflow]
 ---
 
